@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop — Sway Luxury | African Fashion</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Josefin+Sans:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAVIGATION -->
+  <nav id="mainNav">
+    <a href="index.html" class="logo"><span class="logo-sway">Sway</span><span class="logo-luxury">Luxury</span></a>
+    <ul class="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:16px;">
+      <div class="nav-icons">
+        <a href="wishlist.html" class="nav-icon-btn" data-tip="Wishlist"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg><span class="icon-badge" id="wishlistBadge">0</span></a>
+        <a href="cart.html" class="nav-icon-btn" data-tip="Cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg><span class="icon-badge" id="cartBadge">0</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="grain"></div>
+    <div class="hero-image-panel">
+      <span class="hero-image-label">SS 2026 Collection</span>
+    </div>
+    <div class="hero-inner">
+      <div class="eyebrow">SS 2026</div>
+      <h1 class="page-title">All <em>Products</em></h1>
+      <p class="page-sub">Browse our full collection — dresses, suits, coats, and more. Each piece is handmade with premium African-inspired fabrics for men and women.</p>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-strip">
+    <div class="marquee-track" id="marqueeTrack"></div>
+  </div>
+
+  <!-- FILTER BAR -->
+  <div class="filter-bar" id="filterBar">
+    <div class="filter-tabs">
+      <button class="filter-tab active" data-filter="all">All Items</button>
+      <button class="filter-tab" data-filter="women">Women</button>
+      <button class="filter-tab" data-filter="men" id="mens">Men</button>
+      <button class="filter-tab" data-filter="evening">Evening Wear</button>
+      <button class="filter-tab" data-filter="everyday">Everyday Luxe</button>
+      <button class="filter-tab" data-filter="accessories">Accessories</button>
+    </div>
+    <div class="filter-right">
+      <span class="sort-label">Sort</span>
+      <select class="sort-select" id="sortSelect">
+        <option value="featured">Featured</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+        <option value="newest">Newest First</option>
+      </select>
+      <div class="view-toggle">
+        <button class="view-btn active" id="gridViewBtn" title="Grid view">
+          <svg viewBox="0 0 16 16"><rect x="1" y="1" width="6" height="6"/><rect x="9" y="1" width="6" height="6"/><rect x="1" y="9" width="6" height="6"/><rect x="9" y="9" width="6" height="6"/></svg>
+        </button>
+        <button class="view-btn" id="listViewBtn" title="List view">
+          <svg viewBox="0 0 16 16"><line x1="1" y1="4" x2="15" y2="4"/><line x1="1" y1="8" x2="15" y2="8"/><line x1="1" y1="12" x2="15" y2="12"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCTS -->
+  <section class="products-section">
+    <div class="results-bar reveal">
+      <div class="results-count">Showing <span id="resultCount">16</span> items</div>
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="section-label">Stay Updated</div>
+    <h2 class="section-title">Get Early <em>Access</em></h2>
+    <p class="nl-sub">Be the first to hear about new arrivals, sales, and events. No spam, ever.</p>
+    <form class="nl-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+      <input class="nl-input" type="email" placeholder="Enter your email" required />
+      <button type="submit" class="nl-btn">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-sway">Sway</span>
+          <span class="logo-luxury" style="color:rgba(255,255,255,0.22);">Luxury</span>
+        </a>
+        <p>Premium African-inspired fashion, made with care. Built for people who value bold design and lasting quality.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="#">Women's Wear</a></li>
+          <li><a href="#">Men's Wear</a></li>
+          <li><a href="#">Evening Wear</a></li>
+          <li><a href="#">Everyday Luxe</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>About</h4>
+        <ul>
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">How We Make It</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">Custom Orders</a></li>
+          <li><a href="#">Styling Service</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2026 Sway Luxury. All rights reserved.</span>
+      <div class="footer-social">
+        <a href="#" class="social-link">
+          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="#" class="social-link">
+          <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Sway Luxury | African Fashion</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Josefin+Sans:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="about.css">
+
+</head>
+<body>
+
+  <!-- 
+       TOAST NOTIFICATION
+        -->
+
+  <div class="about-toast" id="aboutToast">
+    <span class="toast-icon" id="aboutToastIcon">✉️</span>
+    <div class="toast-body">
+      <div class="toast-title-text" id="aboutToastTitle">Subscribed!</div>
+      <div class="toast-msg" id="aboutToastMsg">You're on the list.</div>
+    </div>
+    <button class="toast-close" onclick="hideAboutToast()">✕</button>
+  </div>
+
+
+  <!-- 
+       NAVIGATION
+        -->
+
+  <nav id="mainNav">
+    <a href="index.html" class="logo">
+      <span class="logo-sway">Sway</span>
+      <span class="logo-luxury">Luxury</span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+    </ul>
+
+    <div style="display:flex; align-items:center; gap:16px;">
+      <div class="nav-icons">
+        <a href="wishlist.html" class="nav-icon-btn" data-tip="Wishlist">
+          <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          <span class="icon-badge" id="wishlistBadge">0</span>
+        </a>
+        <a href="cart.html" class="nav-icon-btn" data-tip="Cart">
+          <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+          <span class="icon-badge" id="cartBadge">0</span>
+        </a>
+      </div>
+      <a href="index.html" class="nav-cta">Shop Now</a>
+    </div>
+  </nav>
+
+
+  <!-- 
+       HERO
+        -->
+
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="grain"></div>
+    <div class="about-hero-panel"></div>
+    <div class="hero-inner">
+      <div class="eyebrow">Our Story</div>
+      <h1 class="page-title">The House of <em>Sway</em></h1>
+      <p class="page-sub">Rooted in African heritage, refined for the world. We craft clothing that moves with you — not against you.</p>
+    </div>
+  </section>
+
+
+  <!-- 
+       OUR STORY
+        -->
+
+  <section class="story-section">
+    <div class="story-grid">
+      <div class="story-image reveal"></div>
+      <div class="story-text">
+        <div class="story-label reveal">Our Beginning</div>
+        <h2 class="reveal">Where <em>craft</em> meets culture</h2>
+        <p class="reveal">Sway Luxury was born in Lagos in 2010 from a singular obsession — clothing that moves with the body, not against it. Each piece is conceived in our studio, where master tailors translate the fluidity of motion into wearable art.</p>
+        <p class="reveal">We source only the finest materials: Ethiopian cotton, Ghanaian kente silk, Moroccan wool. Every stitch is deliberate, every seam a statement. We do not follow trends — we define them.</p>
+        <p class="reveal">From a small workshop with three tailors to a global brand worn in over 60 countries, our commitment has never changed: honour the craft, celebrate the culture, dress the world.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- 
+       VALUES
+        -->
+
+  <section class="values-section">
+    <div class="values-header reveal">
+      <h2>What We <em>Stand For</em></h2>
+      <p>Every decision we make is guided by three core principles that define who we are.</p>
+    </div>
+    <div class="values-grid">
+      <div class="value-card reveal">
+        <div class="value-icon">✋</div>
+        <div class="value-title">Artisan Heritage</div>
+        <p class="value-desc">Every piece is touched by hands trained in the finest Pan-African craft tradition. We preserve techniques passed down through generations while pushing boundaries in design.</p>
+      </div>
+      <div class="value-card reveal">
+        <div class="value-icon">🌍</div>
+        <div class="value-title">Sustainable Luxury</div>
+        <p class="value-desc">We believe luxury and responsibility coexist. From ethically sourced fabrics to zero-waste patterns, sustainability is woven into everything we create.</p>
+      </div>
+      <div class="value-card reveal">
+        <div class="value-icon">💎</div>
+        <div class="value-title">Timeless Design</div>
+        <p class="value-desc">We design for permanence, not seasons. Our silhouettes transcend trends, becoming wardrobe cornerstones that improve with age and wear.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- 
+       STATS
+        -->
+
+  <section class="stats-section">
+    <div class="stats-grid">
+      <div class="reveal">
+        <div class="stat-big">14+</div>
+        <div class="stat-label-light">Years of Craft</div>
+      </div>
+      <div class="reveal">
+        <div class="stat-big">62</div>
+        <div class="stat-label-light">Countries Served</div>
+      </div>
+      <div class="reveal">
+        <div class="stat-big">3K+</div>
+        <div class="stat-label-light">Artisan Hours / Collection</div>
+      </div>
+      <div class="reveal">
+        <div class="stat-big">40K</div>
+        <div class="stat-label-light">Happy Clients</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- 
+       TEAM
+        -->
+
+  <section class="team-section">
+    <div class="team-header reveal">
+      <h2>The <em>Team</em></h2>
+    </div>
+    <div class="team-grid">
+
+      <div class="team-card reveal">
+        <img class="team-photo" src="https://images.pexels.com/photos/7779233/pexels-photo-7779233.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=300&h=300&crop=faces&facepad=3" alt="Adaeze Okonkwo" />
+        <div class="team-name">Adaeze Okonkwo</div>
+        <div class="team-role">Founder & Creative Director</div>
+        <p class="team-bio">Adaeze founded Sway in 2010 with a vision to bring African luxury to the global stage. Her designs have graced runways from Lagos to Paris.</p>
+      </div>
+
+      <div class="team-card reveal">
+        <img class="team-photo" src="https://images.pexels.com/photos/16237651/pexels-photo-16237651.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=300&h=300&crop=faces&facepad=3" alt="Ngozi Eze" />
+        <div class="team-name">Ngozi Eze</div>
+        <div class="team-role">Head of Design</div>
+        <p class="team-bio">Ngozi leads the design team with 12 years of experience in haute couture. She blends traditional African textiles with contemporary silhouettes.</p>
+      </div>
+
+      <div class="team-card reveal">
+        <img class="team-photo" src="https://images.pexels.com/photos/14577494/pexels-photo-14577494.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=300&h=300&crop=faces&facepad=3" alt="Amara Diallo" />
+        <div class="team-name">Amara Diallo</div>
+        <div class="team-role">Master Tailor</div>
+        <p class="team-bio">With over 20 years at the cutting table, Amara ensures every Sway garment meets the highest standard of craftsmanship.</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- 
+       NEWSLETTER
+        -->
+
+  <section class="newsletter">
+    <div class="section-label">Stay Updated</div>
+    <h2 class="section-title">Get Early <em>Access</em></h2>
+    <p class="nl-sub">Be the first to hear about new arrivals, sales, and events. No spam, ever.</p>
+    <form class="nl-form" id="aboutNlForm" onsubmit="handleAboutNewsletter(event)">
+      <input class="nl-input" type="email" id="aboutNlEmail" placeholder="Enter your email" required />
+      <button type="submit" class="nl-btn" id="aboutNlBtn">Subscribe</button>
+    </form>
+  </section>
+
+
+  <!-- 
+       FOOTER
+        -->
+
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-sway">Sway</span>
+          <span class="logo-luxury" style="color:rgba(255,255,255,0.22);">Luxury</span>
+        </a>
+        <p>Premium African-inspired fashion, made with care. Built for people who value bold design and lasting quality.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="index.html">Women's Wear</a></li>
+          <li><a href="index.html">Men's Wear</a></li>
+          <li><a href="index.html">Evening Wear</a></li>
+          <li><a href="index.html">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="services.html">Custom Orders</a></li>
+          <li><a href="services.html">Styling Service</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="#">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2026 Sway Luxury. All rights reserved.</span>
+      <div class="footer-social">
+        <a href="#" class="social-link">
+          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="#" class="social-link">
+          <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- 
+       SCRIPTS
+        -->
+
+  <script src="script.js"></script>
+
+  <script>
+
+    // ── Init ──
+    initNavScroll();
+    initRevealAnimations();
+    updateNavCounters();
+
+
+    // ── Toast Functions ──
+
+    var aboutToastTimer;
+
+    function showAboutToast(icon, title, msg, borderColor) {
+      var t = document.getElementById('aboutToast');
+
+      document.getElementById('aboutToastIcon').textContent = icon;
+      document.getElementById('aboutToastTitle').textContent = title;
+      document.getElementById('aboutToastMsg').textContent = msg;
+      t.style.borderLeftColor = borderColor || '#2ecc71';
+
+      // Force reflow then show
+      void t.offsetWidth;
+      t.classList.add('show');
+
+      // Auto-dismiss after 5 seconds
+      clearTimeout(aboutToastTimer);
+      aboutToastTimer = setTimeout(function () {
+        hideAboutToast();
+      }, 5000);
+    }
+
+    function hideAboutToast() {
+      document.getElementById('aboutToast').classList.remove('show');
+      clearTimeout(aboutToastTimer);
+    }
+
+
+    // ── Newsletter Handler ──
+
+    function handleAboutNewsletter(e) {
+      e.preventDefault();
+
+      var emailInput = document.getElementById('aboutNlEmail');
+      var btn = document.getElementById('aboutNlBtn');
+      var email = emailInput.value.trim();
+
+      // Validation — empty
+      if (!email) {
+        showAboutToast('⚠️', 'Email Required', 'Please enter your email address.', '#c0392b');
+        return;
+      }
+
+      // Validation — format
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        showAboutToast('⚠️', 'Invalid Email', 'Please enter a valid email address.', '#c0392b');
+        return;
+      }
+
+      // Loading state
+      var original = btn.textContent;
+      btn.textContent = 'Subscribing...';
+      btn.disabled = true;
+
+      // Simulate API call
+      setTimeout(function () {
+
+        // Success state
+        btn.textContent = '✓ Subscribed!';
+        btn.style.background = '#2ecc71';
+        btn.style.borderColor = '#2ecc71';
+
+        // Show toast
+        showAboutToast(
+          '✉️',
+          'Welcome to the Circle!',
+          'We\'ve added ' + email + ' to our mailing list.',
+          '#2ecc71'
+        );
+
+        // Save to localStorage
+        var subs = JSON.parse(localStorage.getItem('swaySubscribers') || '[]');
+        if (subs.indexOf(email) === -1) {
+          subs.push(email);
+          localStorage.setItem('swaySubscribers', JSON.stringify(subs));
+        }
+
+        // Reset form after 3 seconds
+        setTimeout(function () {
+          emailInput.value = '';
+          btn.textContent = original;
+          btn.style.background = '';
+          btn.style.borderColor = '';
+          btn.disabled = false;
+        }, 3000);
+
+      }, 1200);
+    }
+
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,427 @@
+
+
+    /* ==========================================
+       ABOUT PAGE — Hero Panel
+       ========================================== */
+
+    .about-hero-panel {
+      position: absolute;
+      right: 0;
+      top: 0;
+      bottom: 0;
+      width: 38%;
+      background: url("https://images.pexels.com/photos/3342364/pexels-photo-3342364.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800") center/cover no-repeat;
+      clip-path: polygon(14% 0, 100% 0, 100% 100%, 0% 100%);
+    }
+
+    .about-hero-panel::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(13, 27, 42, 0.4),
+        rgba(13, 27, 42, 0.1) 40%,
+        rgba(139, 26, 26, 0.2)
+      );
+    }
+
+
+    /* ==========================================
+       ABOUT PAGE — Our Story Section
+       ========================================== */
+
+    .story-section {
+      padding: 100px 50px;
+      background: var(--white);
+    }
+
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .story-image {
+      height: 500px;
+      background: url("https://images.pexels.com/photos/28735238/pexels-photo-28735238.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=800&w=1200") center/cover no-repeat;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .story-image::after {
+      content: '';
+      position: absolute;
+      bottom: -16px;
+      right: -16px;
+      width: 100px;
+      height: 100px;
+      border: 2px solid var(--crimson);
+    }
+
+    .story-text h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.4rem, 4vw, 3.6rem);
+      font-weight: 300;
+      color: var(--navy);
+      line-height: 1.1;
+      margin-bottom: 28px;
+    }
+
+    .story-text h2 em {
+      font-style: italic;
+      color: var(--crimson);
+    }
+
+    .story-text p {
+      font-size: 1.05rem;
+      line-height: 2.1;
+      color: var(--gray);
+      font-weight: 300;
+      margin-bottom: 20px;
+    }
+
+    .story-label {
+      font-size: 0.85rem;
+      letter-spacing: 0.45em;
+      text-transform: uppercase;
+      color: var(--crimson);
+      font-weight: 300;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .story-label::before {
+      content: '';
+      display: inline-block;
+      width: 32px;
+      height: 1.5px;
+      background: var(--crimson);
+    }
+
+
+    /* ==========================================
+       ABOUT PAGE — Values Section
+       ========================================== */
+
+    .values-section {
+      padding: 100px 50px;
+      background: var(--cream);
+    }
+
+    .values-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 70px;
+    }
+
+    .values-header h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.4rem, 4vw, 3.6rem);
+      font-weight: 300;
+      color: var(--navy);
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+
+    .values-header h2 em {
+      font-style: italic;
+      color: var(--crimson);
+    }
+
+    .values-header p {
+      font-size: 1.05rem;
+      color: var(--gray);
+      font-weight: 300;
+      line-height: 1.9;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 3px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .value-card {
+      background: var(--white);
+      padding: 48px 36px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .value-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 60px rgba(13, 27, 42, 0.08);
+    }
+
+    .value-icon {
+      font-size: 2.2rem;
+      margin-bottom: 22px;
+    }
+
+    .value-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 300;
+      color: var(--navy);
+      font-style: italic;
+      margin-bottom: 14px;
+    }
+
+    .value-desc {
+      font-size: 1rem;
+      line-height: 1.9;
+      color: var(--gray);
+      font-weight: 300;
+    }
+
+
+    /* ==========================================
+       ABOUT PAGE — Stats Section
+       ========================================== */
+
+    .stats-section {
+      padding: 80px 50px;
+      background: var(--navy);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 40px;
+      max-width: 1000px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .stat-big {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3.6rem;
+      font-weight: 300;
+      color: var(--white);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .stat-label-light {
+      font-size: 0.88rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.45);
+      font-weight: 300;
+    }
+
+
+    /* ==========================================
+       ABOUT PAGE — Team Section
+       ========================================== */
+
+    .team-section {
+      padding: 100px 50px;
+      background: var(--white);
+    }
+
+    .team-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 60px;
+    }
+
+    .team-header h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.4rem, 4vw, 3.6rem);
+      font-weight: 300;
+      color: var(--navy);
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+
+    .team-header h2 em {
+      font-style: italic;
+      color: var(--crimson);
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 36px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .team-card {
+      text-align: center;
+    }
+
+    .team-photo {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin: 0 auto 20px;
+      border: 3px solid var(--gray-pale);
+      filter: grayscale(20%);
+    }
+
+    .team-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      font-weight: 400;
+      color: var(--navy);
+      font-style: italic;
+      margin-bottom: 6px;
+    }
+
+    .team-role {
+      font-size: 0.88rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--crimson);
+      font-weight: 300;
+      margin-bottom: 12px;
+    }
+
+    .team-bio {
+      font-size: 0.95rem;
+      color: var(--gray);
+      font-weight: 300;
+      line-height: 1.8;
+      max-width: 280px;
+      margin: 0 auto;
+    }
+
+
+    /* ==========================================
+       ABOUT PAGE — Toast Notification
+       ========================================== */
+
+    .about-toast {
+      position: fixed;
+      bottom: 40px;
+      left: 50%;
+      transform: translateX(-50%) translateY(120px);
+      z-index: 10000;
+      padding: 22px 40px;
+      background: var(--navy);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      box-shadow: 0 16px 50px rgba(0, 0, 0, 0.3);
+      border-left: 4px solid #2ecc71;
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.5s ease;
+      max-width: 520px;
+      width: 90%;
+    }
+
+    .about-toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+      pointer-events: all;
+    }
+
+    .toast-icon {
+      font-size: 1.6rem;
+      flex-shrink: 0;
+    }
+
+    .toast-body {
+      flex: 1;
+    }
+
+    .toast-title-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem;
+      font-weight: 400;
+      font-style: italic;
+      margin-bottom: 4px;
+    }
+
+    .toast-msg {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.6);
+      font-weight: 300;
+      line-height: 1.5;
+    }
+
+    .toast-close {
+      background: none;
+      border: none;
+      color: rgba(255, 255, 255, 0.4);
+      font-size: 1.3rem;
+      cursor: pointer;
+      padding: 4px 8px;
+      transition: color 0.3s;
+    }
+
+    .toast-close:hover {
+      color: var(--white);
+    }
+
+
+    /* ==========================================
+       ABOUT PAGE — Newsletter Fix
+       ========================================== */
+
+    .newsletter .section-label,
+    .newsletter .section-title,
+    .newsletter .nl-sub,
+    .newsletter .nl-form {
+      position: relative;
+      z-index: 1;
+    }
+
+    .newsletter::before {
+      pointer-events: none;
+    }
+
+
+    /* ==========================================
+       ABOUT PAGE — Responsive
+       ========================================== */
+
+    @media (max-width: 900px) {
+      .about-hero-panel {
+        display: none;
+      }
+
+      .story-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .story-image {
+        height: 300px;
+      }
+
+      .values-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .team-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .story-section,
+      .values-section,
+      .team-section {
+        padding: 70px 24px;
+      }
+
+      .stats-section {
+        padding: 60px 24px;
+      }
+    }
+

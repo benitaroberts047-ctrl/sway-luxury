@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | Sway Luxury</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Josefin+Sans:wght@200;300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="pages.css" />
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <nav>
+    <a href="index.html" class="logo"><span class="logo-sway">Sway</span><span class="logo-luxury">Luxury</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html#collections">Collections</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a class="active" href="admin-dashboard.html">Admin</a></li>
+      <li><a href="legal.html">Legal</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:16px;"><div class="nav-icons"><a href="client-dashboard.html" class="nav-icon-btn" data-tip="Client Portal"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></a><a href="admin-dashboard.html" class="nav-icon-btn" data-tip="Admin Panel"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></a></div><a href="index.html#collections" class="nav-cta">Shop Now</a></div>
+  </nav>
+
+  <main class="dashboard-shell">
+    <aside class="sidebar">
+      <div style="margin-bottom:32px;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,0.08);display:flex;align-items:center;gap:14px;">
+        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=80&h=80&auto=format&fit=crop&q=80" alt="Admin" style="width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid rgba(139,26,26,0.5);flex-shrink:0;" />
+        <div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:300;color:var(--white);line-height:1.2;">Studio Admin</div>
+          <div style="font-size:0.52rem;letter-spacing:0.45em;color:var(--crimson-accent);text-transform:uppercase;font-weight:300;margin-top:4px;">Head of Ops</div>
+        </div>
+      </div>
+      <div class="sidebar-title">Admin Suite</div>
+      <a class="side-link active" href="#">Overview</a>
+      <a class="side-link" href="#">Inventory</a>
+      <a class="side-link" href="#">Orders</a>
+      <a class="side-link" href="#">Clients</a>
+      <a class="side-link" href="#">Content</a>
+    </aside>
+
+    <section class="dashboard-main">
+      <div class="dash-header reveal">
+        <div>
+          <div class="section-label">Operations</div>
+          <h1 class="dash-title">Studio<br><em>Control</em></h1>
+        </div>
+        <a href="services.html" class="btn-primary">Review Queue</a>
+      </div>
+
+      <div class="metric-grid">
+        <div class="metric reveal"><strong>$42K</strong><span>Revenue this week</span></div>
+        <div class="metric reveal reveal-delay-1"><strong>27</strong><span>Open orders</span></div>
+        <div class="metric reveal reveal-delay-2"><strong>9</strong><span>Low stock alerts</span></div>
+        <div class="metric reveal"><strong>14</strong><span>Concierge requests</span></div>
+      </div>
+
+      <div class="table-block reveal">
+        <h2 class="table-title">Fulfillment Queue</h2>
+        <div class="order-row"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=60&h=60&auto=format&fit=crop&q=80" style="width:40px;height:48px;object-fit:cover;flex-shrink:0;" alt="" /><span>SW-26034</span><span>Amara O.</span><span>Rouge Dress</span><span class="status">Approve Fit</span></div>
+        <div class="order-row"><img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=60&h=60&auto=format&fit=crop&q=80" style="width:40px;height:48px;object-fit:cover;flex-shrink:0;" alt="" /><span>SW-26031</span><span>Isabelle M.</span><span>Onyx Dusk Coat</span><span class="status">Pack</span></div>
+        <div class="order-row"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=60&h=60&auto=format&fit=crop&q=80" style="width:40px;height:48px;object-fit:cover;flex-shrink:0;" alt="" /><span>SW-26029</span><span>Yemi A.</span><span>Bespoke Suiting</span><span class="status">Deposit Paid</span></div>
+      </div>
+
+      <div class="grid-2" style="margin-top:36px;">
+        <article class="panel reveal">
+          <div class="panel-label">Inventory</div>
+          <h3 class="panel-title">Critical pieces</h3>
+          <p>Onyx Dusk Coat in size M, Silk Blouse in ivory, and Ash Jacket in charcoal are below reorder threshold.</p>
+        </article>
+        <article class="panel dark reveal reveal-delay-1">
+          <div class="panel-label">Client Care</div>
+          <h3 class="panel-title">Concierge notes</h3>
+          <p>Three VIP clients are awaiting styling recommendations for late-May events. Assign stylist coverage before close of day.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="pages.js"></script>
+</body>
+</html>

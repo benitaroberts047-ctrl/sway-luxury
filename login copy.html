@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sway Luxury • Sign In</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Josefin+Sans:wght@200;300;400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0d1b2a;
+      --navy-mid: #1a2e45;
+      --navy-light: #243d57;
+      --crimson: #8b1a1a;
+      --crimson-light: #a52020;
+      --crimson-accent: #c0392b;
+      --gray: #9a9a9a;
+      --gray-light: #c8c8c8;
+      --gray-pale: #e8e4e0;
+      --cream: #f4f1ec;
+      --white: #ffffff;
+    }
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Josefin Sans', sans-serif;
+      background: var(--navy);
+      color: var(--white);
+      overflow-x: hidden;
+      cursor: none;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    /* Custom cursor */
+    .cursor {
+      position: fixed;
+      width: 10px; height: 10px;
+      background: var(--crimson);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 9999;
+      transform: translate(-50%, -50%);
+      transition: transform 0.1s ease;
+    }
+    .cursor-ring {
+      position: fixed;
+      width: 36px; height: 36px;
+      border: 1px solid var(--crimson);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 9998;
+      transform: translate(-50%, -50%);
+      transition: all 0.18s ease;
+      opacity: 0.6;
+    }
+
+    /* Background */
+    .login-bg {
+      position: absolute;
+      inset: 0;
+      background: 
+        linear-gradient(rgba(13, 27, 42, 0.85), rgba(13, 27, 42, 0.92)),
+        url("https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=2000&auto=format&fit=crop&q=80") center/cover no-repeat;
+      z-index: -1;
+    }
+
+    .grain {
+      position: absolute; inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
+      background-size: 180px;
+      opacity: 0.4;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 420px;
+      padding: 40px 50px;
+      background: rgba(13, 27, 42, 0.75);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+    }
+
+    .logo {
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 50px;
+    }
+    .logo-sway {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3.2rem;
+      font-weight: 300;
+      color: var(--white);
+      letter-spacing: 0.2em;
+      font-style: italic;
+    }
+    .logo-luxury {
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.6em;
+      color: var(--gray-light);
+      font-weight: 200;
+      margin-top: 4px;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.1rem;
+      font-weight: 300;
+      text-align: center;
+      margin-bottom: 8px;
+      color: var(--white);
+    }
+
+    .subtitle {
+      text-align: center;
+      font-size: 0.75rem;
+      letter-spacing: 0.25em;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 45px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .input-group {
+      position: relative;
+    }
+
+    label {
+      display: block;
+      font-size: 0.62rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gray-light);
+      margin-bottom: 8px;
+      font-weight: 300;
+    }
+
+    input {
+      width: 100%;
+      padding: 16px 20px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.15);
+      color: var(--white);
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 0.95rem;
+      transition: all 0.3s ease;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: var(--crimson);
+      background: rgba(255,255,255,0.1);
+    }
+
+    .options {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.7rem;
+    }
+
+    .checkbox {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--gray-light);
+      font-weight: 300;
+      cursor: pointer;
+    }
+
+    .forgot {
+      color: var(--gray-light);
+      text-decoration: none;
+      font-size: 0.7rem;
+      transition: color 0.3s;
+    }
+    .forgot:hover {
+      color: var(--crimson-accent);
+    }
+
+    .btn-login {
+      padding: 18px;
+      background: var(--crimson);
+      color: var(--white);
+      border: none;
+      font-size: 0.68rem;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      font-weight: 300;
+      cursor: none;
+      transition: all 0.3s ease;
+      margin-top: 10px;
+    }
+
+    .btn-login:hover {
+      background: var(--crimson-light);
+      transform: translateY(-2px);
+    }
+
+    .divider {
+      text-align: center;
+      margin: 35px 0 25px;
+      position: relative;
+      color: rgba(255,255,255,0.3);
+      font-size: 0.65rem;
+      letter-spacing: 0.3em;
+    }
+    .divider::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: rgba(255,255,255,0.1);
+    }
+    .divider span {
+      background: rgba(13, 27, 42, 0.75);
+      padding: 0 20px;
+    }
+
+    .social-login {
+      display: flex;
+      gap: 12px;
+    }
+
+    .social-btn {
+      flex: 1;
+      padding: 14px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-size: 0.75rem;
+      transition: all 0.3s;
+    }
+
+    .social-btn:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: var(--crimson);
+    }
+
+    .signup-link {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.72rem;
+      color: var(--gray-light);
+    }
+    .signup-link a {
+      color: var(--crimson-accent);
+      text-decoration: none;
+    }
+    .signup-link a:hover {
+      text-decoration: underline;
+    }
+
+    .nav-back {
+      position: absolute;
+      top: 40px;
+      left: 40px;
+      color: rgba(255,255,255,0.6);
+      text-decoration: none;
+      font-size: 0.65rem;
+      letter-spacing: 0.3em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 30px 24px;
+        margin: 20px;
+      }
+      .nav-back {
+        top: 20px;
+        left: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <a href="index.html" class="nav-back">← BACK TO HOME</a>
+
+  <div class="login-bg"></div>
+  <div class="grain"></div>
+
+  <div class="container">
+    <a href="index.html" class="logo">
+      <span class="logo-sway">Sway</span>
+      <span class="logo-luxury">Luxury</span>
+    </a>
+
+    <h1>Welcome Back</h1>
+    <p class="subtitle">Sign in to your account</p>
+
+    <form id="loginForm">
+      <div class="input-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="you@elegance.com" required>
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="••••••••" required>
+      </div>
+
+      <div class="options">
+        <label class="checkbox">
+          <input type="checkbox" id="remember">
+          <span>Remember me</span>
+        </label>
+        <a href="#" class="forgot">Forgot Password?</a>
+      </div>
+
+      <button type="submit" class="btn-login">Sign In</button>
+    </form>
+
+    <div class="divider"><span>OR</span></div>
+
+    <div class="social-login">
+      <button class="social-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.51h5.92c-.25 1.37-1 2.53-2.12 3.3v2.7h3.42c2-1.84 3.14-4.55 3.14-7.76z"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.42-2.7c-.95.64-2.17 1.02-3.86 1.02-2.97 0-5.5-2-6.4-4.7H2.18v2.95C3.99 20.53 7.7 23 12 23z"/><path d="M5.6 14.36c-.34-.98-.54-2.02-.54-3.1s.2-2.12.54-3.1V5.3H2.18C1.43 6.98 1 8.96 1 12s.43 5.02 1.18 6.7l3.42-2.95z"/><path d="M12 4.75c1.64 0 3.1.56 4.25 1.66l3.18-3.18C17.46 1.72 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.3l3.42 2.95c.9-2.7 3.43-4.7 6.4-4.7z"/></svg>
+        Google
+      </button>
+      <button class="social-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231z"/></svg>
+        X
+      </button>
+    </div>
+
+    <div class="signup-link">
+      Don't have an account? <a href="#">Create one</a>
+    </div>
+  </div>
+
+  <script>
+    // Custom cursor
+    const cursor = document.getElementById('cursor');
+    const ring = document.getElementById('cursorRing');
+    let mx = 0, my = 0, rx = 0, ry = 0;
+
+    document.addEventListener('mousemove', e => {
+      mx = e.clientX;
+      my = e.clientY;
+    });
+
+    function animateCursor() {
+      cursor.style.left = mx + 'px';
+      cursor.style.top = my + 'px';
+      rx += (mx - rx) * 0.12;
+      ry += (my - ry) * 0.12;
+      ring.style.left = rx + 'px';
+      ring.style.top = ry + 'px';
+      requestAnimationFrame(animateCursor);
+    }
+    animateCursor();
+
+    // Scale cursor on interactive elements
+    document.querySelectorAll('a, button, input').forEach(el => {
+      el.addEventListener('mouseenter', () => {
+        ring.style.transform = 'translate(-50%,-50%) scale(2.2)';
+        ring.style.opacity = '0.35';
+      });
+      el.addEventListener('mouseleave', () => {
+        ring.style.transform = 'translate(-50%,-50%) scale(1)';
+        ring.style.opacity = '0.6';
+      });
+    });
+
+    // Form submission (demo)
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = this.querySelector('button');
+      const originalText = btn.textContent;
+      
+      btn.style.transition = 'all 0.4s';
+      btn.textContent = 'SIGNING IN...';
+      
+      setTimeout(() => {
+        alert("Welcome back to Sway Luxury.");
+        btn.textContent = originalText;
+        window.location.href = "client-dashboard.html";
+      }, 1400);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Sway Luxury</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Josefin+Sans:wght@200;300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+ <nav id="mainNav">
+    <a href="index.html" class="logo"><span class="logo-sway">Sway</span><span class="logo-luxury">Luxury</span></a>
+    <ul class="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:16px;">
+      <div class="nav-icons">
+        <a href="wishlist.html" class="nav-icon-btn" data-tip="Wishlist"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg><span class="icon-badge" id="wishlistBadge">0</span></a>
+        <a href="cart.html" class="nav-icon-btn" data-tip="Cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg><span class="icon-badge" id="cartBadge">0</span></a>
+      </div>
+      <a href="shop.html" class="nav-cta">Shop Now</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="grain"></div>
+    <div class="page-hero-content">
+      <div class="page-hero-eyebrow">Reach Us</div>
+      <h1 class="page-hero-title">Get in<br><em>Touch</em></h1>
+    </div>
+  </section>
+
+  <!-- BREADCRUMB -->
+  <!-- <div class="breadcrumb">
+    <a href="landing.html">Home</a>
+    <span class="breadcrumb-sep">—</span>
+    <span class="breadcrumb-current">Contact</span>
+  </div> -->
+
+  <!-- CONTACT -->
+  <div class="contact-wrapper">
+    <!-- LEFT -->
+    <div class="contact-left">
+      <div class="contact-left-label">Our Ateliers</div>
+      <h2 class="contact-left-title">We'd love to<br><em>hear from you</em></h2>
+      <p class="contact-left-desc">Whether you're enquiring about a bespoke commission, a private styling session, or simply wish to learn more about our house — we respond to every message within 24 hours.</p>
+
+      <div class="contact-info-list">
+        <a href="mailto:hello@swayluxury.com" class="contact-info-item">
+          <div class="contact-info-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div><div class="contact-info-type">Email</div><div class="contact-info-value">hello@swayluxury.com</div></div>
+        </a>
+        <a href="tel:+2341234567890" class="contact-info-item">
+          <div class="contact-info-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+          <div><div class="contact-info-type">Phone</div><div class="contact-info-value">+234 (0) 123 456 7890</div></div>
+        </a>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><div class="contact-info-type">Head Office</div><div class="contact-info-value">14 Victoria Island<br>Lagos, Nigeria</div></div>
+        </div>
+        <a href="https://wa.me/2341234567890" class="contact-info-item" target="_blank" rel="noopener">
+          <div class="contact-info-icon"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg></div>
+          <div><div class="contact-info-type">WhatsApp Concierge</div><div class="contact-info-value">Available Mon – Sat, 9am – 7pm WAT</div></div>
+        </a>
+      </div>
+
+      <div class="atelier-hours">
+        <div class="atelier-hours-title">Atelier Hours · Lagos HQ</div>
+        <div class="hours-row"><span class="hours-day">Monday – Friday</span><span class="hours-time">9:00 – 19:00</span></div>
+        <div class="hours-row"><span class="hours-day">Saturday</span><span class="hours-time">10:00 – 17:00</span></div>
+        <div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-time closed">Closed</span></div>
+      </div>
+
+      <div class="contact-socials">
+        <a href="#" class="contact-social-btn"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="#" class="contact-social-btn"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="#" class="contact-social-btn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+      </div>
+    </div>
+
+    <!-- RIGHT: Form -->
+    <div class="contact-right">
+      <div class="form-header">
+        <div class="form-header-label">Send a Message</div>
+        <h2 class="form-header-title">Your <em>Enquiry</em></h2>
+      </div>
+      <div class="enquiry-tabs" id="enquiryTabs">
+        <button class="enquiry-tab active" data-tab="general">General</button>
+        <button class="enquiry-tab" data-tab="bespoke">Bespoke</button>
+        <button class="enquiry-tab" data-tab="styling">Styling</button>
+        <button class="enquiry-tab" data-tab="press">Press</button>
+        <button class="enquiry-tab" data-tab="wholesale">Wholesale</button>
+      </div>
+      <form id="contactForm" novalidate>
+        <input type="hidden" id="enquiryType" value="general" />
+        <div class="form-grid">
+          <div class="form-group"><label class="form-label">First Name <span>*</span></label><input class="form-input" type="text" id="firstName" placeholder="Firstname" required /></div>
+          <div class="form-group"><label class="form-label">Last Name <span>*</span></label><input class="form-input" type="text" id="lastName" placeholder="Lastname" required /></div>
+          <div class="form-group"><label class="form-label">Email Address <span>*</span></label><input class="form-input" type="email" id="email" placeholder="youremail@gmail.com" required /></div>
+          <div class="form-group"><label class="form-label">Phone Number</label><input class="form-input" type="tel" id="phone" placeholder="+234 000 000 0000" /></div>
+          <div class="form-group full"><label class="form-label">Country / City</label>
+            <select class="form-select" id="country"><option value="" disabled selected>Select your location</option><option>Nigeria — Lagos</option><option>Nigeria — Abuja</option><option>United Kingdom — London</option><option>France — Paris</option><option>United States — New York</option><option>United States — Los Angeles</option><option>UAE — Dubai</option><option>Ghana — Accra</option><option>South Africa — Cape Town</option><option>Kenya — Nairobi</option><option>Other</option></select>
+          </div>
+          <div class="form-group full">
+            <div class="form-footer-row"><label class="form-label">Your Message <span>*</span></label><span class="char-count" id="charCount">0 / 600</span></div>
+            <textarea class="form-textarea" id="message" maxlength="600" placeholder="Tell us how we can assist you…" required></textarea>
+          </div>
+        </div>
+        <label class="file-attach" id="fileLabel">
+          <svg viewBox="0 0 24 24"><path d="M21.44 11.05l-9.19 9.19a6 6 0 01-8.49-8.49l9.19-9.19a4 4 0 015.66 5.66l-9.2 9.19a2 2 0 01-2.83-2.83l8.49-8.48"/></svg>
+          <span class="file-attach-text"><span>Attach a reference image</span> — optional, max 5MB</span>
+          <input type="file" id="fileInput" accept="image/*,.pdf" />
+        </label>
+        <div class="consent-row">
+          <input type="checkbox" class="consent-checkbox" id="consent" required />
+          <label class="consent-label" for="consent">I agree to the <a href="#">Privacy Policy</a> and consent to Sway Luxury storing my enquiry details. I understand my information will never be shared with third parties.</label>
+        </div>
+        <button type="submit" class="btn-submit" id="submitBtn"><span>Send Enquiry</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+      </form>
+      <div class="form-success" id="formSuccess">
+        <div class="success-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <h3 class="success-title">Message Received</h3>
+        <p class="success-desc">Thank you for reaching out. A member of our concierge team will respond to your enquiry within 24 hours.</p>
+        <div class="success-ref" id="successRef">REF: SWY-000000</div>
+      </div>
+    </div>
+  </div>
+
+  
+  <!-- LOCATIONS -->
+  <section class="locations">
+    <div class="locations-header reveal">
+      <div class="section-label">Our Ateliers</div>
+      <h2 class="section-title">Find <em>Us</em></h2>
+    </div>
+    <div class="locations-grid">
+      <div class="location-card reveal"><div class="location-img location-img-1"><div class="location-img-overlay"></div></div><div class="location-info"><div class="location-city">Shomolu</div><div class="location-address">14 Adeola Odeku Street<br>Victoria Island, Lagos<br>Nigeria</div><span class="location-tag">Flagship · HQ</span></div></div>
+      <div class="location-card reveal"><div class="location-img location-img-2"><div class="location-img-overlay"></div></div><div class="location-info"><div class="location-city">Paris</div><div class="location-address">8 Rue du Faubourg Saint-Honoré<br>75008 Paris<br>France</div><span class="location-tag">European Atelier</span></div></div>
+      <div class="location-card reveal"><div class="location-img location-img-3"><div class="location-img-overlay"></div></div><div class="location-info"><div class="location-city">Iponri</div><div class="location-address">22 Alaka Street<br>Alaka, Lagos<br>Nigeria</div><span class="location-tag">Showroom</span></div></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="contact-faq">
+    <div class="section-label" style="color:var(--crimson-accent);">Quick Answers<span style="display:inline-block;width:36px;height:1.5px;background:var(--crimson-accent);margin-left:14px;"></span></div>
+    <h2 class="section-title">Common <em>Questions</em></h2>
+    <div class="faq-grid">
+      <div class="faq-item reveal"><div class="faq-q">How long does a bespoke order take?</div><div class="faq-a">Bespoke commissions typically require 6–10 weeks from consultation to delivery, depending on complexity and material sourcing.</div></div>
+      <div class="faq-item reveal"><div class="faq-q">Do you offer international delivery?</div><div class="faq-a">Yes. We deliver to over 62 countries via white-glove courier. All international orders are fully insured and tracked.</div></div>
+      <div class="faq-item reveal"><div class="faq-q">Can I book a private styling session?</div><div class="faq-a">Private styling appointments are available at our Lagos, Paris, and London ateliers. Sessions may also be conducted virtually.</div></div>
+      <div class="faq-item reveal"><div class="faq-q">What is your returns policy?</div><div class="faq-a">Ready-to-wear items may be returned within 14 days of receipt in original unworn condition. Bespoke pieces are non-returnable. Full details in our <a href="#" style="color:var(--crimson-accent);">Legal pages</a>.</div></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand"><a href="landing.html" class="logo"><span class="logo-sway">Sway</span><span class="logo-luxury" style="color:rgba(255,255,255,0.22);">Luxury</span></a><p>Premium African-inspired fashion, made with care. Built for people who value bold design and lasting quality.</p></div>
+      <div class="footer-col"><h4>Collections</h4><ul><li><a href="index.html">Women's Wear</a></li><li><a href="index.html">Men's Wear</a></li><li><a href="index.html">Evening Wear</a></li><li><a href="index.html">Accessories</a></li></ul></div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li><li><a href="#">Press</a></li></ul></div>
+      <div class="footer-col"><h4>Help</h4><ul><li><a href="services.html">Custom Orders</a></li><li><a href="services.html">Styling Service</a></li><li><a href="#">FAQ</a></li><li><a href="#">Terms</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2026 Sway Luxury. All rights reserved.</span>
+      <div class="footer-social">
+        <a href="#" class="social-link"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="#" class="social-link"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="contact.js"></script>
+</body>
+</html>
